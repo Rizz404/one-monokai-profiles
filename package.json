@@ -1,0 +1,31 @@
+{
+  "name": "one-monokai-profile-variants",
+  "publisher": "Rizqiansyah",
+  "version": "1.0.0",
+  "engines": { "vscode": "^1.60.0" },
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "One Monokai (Backend)",
+        "uiTheme": "vs-dark",
+        "path": "./one-monokai-backend.json"
+      },
+      {
+        "label": "One Monokai (Mobile)",
+        "uiTheme": "vs-dark",
+        "path": "./one-monokai-mobile.json"
+      },
+      {
+        "label": "One Monokai (Laravel)",
+        "uiTheme": "vs-dark",
+        "path": "./one-monokai-laravel.json"
+      },
+      {
+        "label": "One Monokai (Frontend JS)",
+        "uiTheme": "vs-dark",
+        "path": "./one-monokai-frontend-js.json"
+      }
+    ]
+  }
+}
